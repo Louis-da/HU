@@ -1,0 +1,11 @@
+{
+  "name": "HU",
+  "type": "Personal website",
+  "description": "一个关于探索、思考与创造的个人空间。/ A personal space for curiosity and creation.",
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "website": "https://aiyunsf.com/",
+  "source": "https://github.com/Louis-da/HU"
+}

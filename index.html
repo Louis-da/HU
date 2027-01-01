@@ -60,31 +60,54 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:12px;bo
 @media(max-width:700px){.shell{width:calc(100% - 36px)}header{padding:22px 0}footer{flex-wrap:wrap}.scene-top{width:calc(100% - 32px);margin-top:18px}.scene-title{top:13%}.temple{top:40%;height:240px;width:205px}.stair{top:calc(40% + 208px)}.mascot-flight{left:19%;top:53%;width:170px;height:170px}.greeting{top:-18%;padding:7px 9px}.greeting b{font-size:11px}.greeting small{font-size:9px}.scene-bottom{bottom:6%}.guide{width:86px;height:86px;right:8px;bottom:16px}.hero{padding-bottom:35px}}
 @media(max-height:650px) and (min-width:701px){.scene-title{top:8%}.scene-title strong{font-size:38px}.temple{top:39%;width:205px;height:256px}.stair{top:calc(39% + 217px);height:70px}.mascot-flight{height:165px;width:165px;top:52%;left:31%}.scene-bottom{bottom:3%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}}
+
+/* Painted world: full-bleed scene, single animated portal positioned against the actual doorway. */
+#entrance{--worldW:max(100vw,177.78svh);--worldH:max(56.25vw,100svh);background:#839e85}
+.world{position:absolute;z-index:-2;left:calc(50% - (var(--worldW) - 100vw)*.25);top:50%;width:var(--worldW);height:var(--worldH);transform:translate(-50%,-50%);transform-origin:75% 47%;transition:transform 1.9s cubic-bezier(.45,.04,.43,1)}
+.world-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;filter:saturate(.91)}
+#entrance:after{z-index:-1;background:linear-gradient(180deg,#102a2712 0%,transparent 60%,#142e2430);box-shadow:inset 0 0 85px #29473821}
+.portal{position:absolute;left:70.4%;top:30.8%;width:9.35%;height:29%;perspective:420px;border-radius:50% 50% 1px 1px;isolation:isolate;overflow:visible}
+.portal-light{position:absolute;inset:0;border-radius:50% 50% 1px 1px;background:radial-gradient(ellipse at 50% 73%,#faf4c9,#b9d6ad 45%,#263627 97%);opacity:0;transition:opacity .9s ease-in .55s}
+.wood-door{position:absolute;inset:0;border:1px solid #65745b;border-radius:50% 50% 1px 1px;transform-origin:0 50%;transition:transform 1.1s cubic-bezier(.23,.55,.32,1) .3s;backface-visibility:hidden;overflow:hidden;background:repeating-linear-gradient(90deg,#536448 0 11%,#899775 12% 17%,#5c684d 18% 23%,#78846a 24% 28%,#4f5c42 29% 31%);box-shadow:inset 0 0 15px #3a432d}
+.door-brace{height:8%;position:absolute;left:3%;right:3%;background:linear-gradient(0deg,#695238,#956e48);border:1px solid #b5a17a;transform:rotate(-5deg);box-shadow:0 2px 4px #382e1c55}.door-brace.top{top:36%}.door-brace.bottom{bottom:22%}
+.door-ring{position:absolute;top:51%;right:13%;width:17%;aspect-ratio:1;border:2px solid #b28a5a;border-radius:50%;background:#59462a66;box-shadow:0 0 0 1px #4f3b28}
+.opening .wood-door{transform:rotateY(-105deg)}.opening .portal-light{opacity:1}.opening .world{transform:translate(-50%,-50%) scale(2.1)}
+.pollen{position:absolute;inset:0;pointer-events:none}.pollen i{position:absolute;left:var(--x);top:var(--y);width:4px;height:4px;border-radius:50%;background:#fff6c9;box-shadow:0 0 9px #fff7b9;opacity:0;animation:speck var(--d) var(--delay) ease-in-out infinite}
+@keyframes speck{0%,100%{opacity:0;transform:translate(0,20px)}35%{opacity:.6}70%{opacity:.18;transform:translate(24px,-50px)}}
+.scene-top .logo,.scene-top .skip{color:#fff9e9;text-shadow:0 1px 10px #31452d90}.scene-top .logo span{color:#ffe0a2}.scene-top .skip{background:#2c432bc4;border-color:#fff8d16b}
+.scene-title{top:19%;left:31%;width:55%;color:#2c493b;text-shadow:0 1px 14px #fffbdfc0}
+.scene-title p{color:#435b4d;font-size:11px;font-weight:600;letter-spacing:.18em}.scene-title strong{font-size:clamp(40px,5vw,76px);font-weight:600;letter-spacing:.13em;text-indent:.13em}.scene-title small{font-size:13px;color:#385143;font-weight:500}
+.mascot-flight{left:43%;top:auto;bottom:11%;width:clamp(190px,22vw,320px);height:clamp(190px,22vw,320px);transform:translate(-20%,0);animation:arrive .95s cubic-bezier(.16,.86,.35,1) both;transition:left 1.55s cubic-bezier(.24,.65,.25,1),bottom 1.55s cubic-bezier(.24,.65,.25,1),transform 1.55s,opacity .65s}
+.opening .mascot-flight{left:77%;top:auto;bottom:36%;transform:translate(-50%,0) scale(.23);opacity:0}
+.scene-bottom{bottom:4.5%}.enter{background:#294c39d9;border:1px solid #dfd4ab;color:#fff9e6;text-shadow:0 1px 2px #2a4537;box-shadow:0 5px 20px #12341f40;padding:14px 26px}.scene-bottom>span{color:#f9f2db;text-shadow:0 1px 6px #1a321f;font-weight:500}
+.opening{animation:cross 2.05s ease-in forwards}@keyframes cross{0%,70%{opacity:1}100%{opacity:0;transform:none}}
+.greeting{background:#fffdf0f0;color:#3b5c3d;box-shadow:0 4px 20px #2f432435;border-color:#d6d1b5}
+.guide{transition:none;filter:drop-shadow(0 3px 6px #806e4c13);width:135px;height:135px}.guide #mascot-fallback{animation:none}
+@media(max-width:700px){#entrance{--worldW:max(100vw,177.78svh);--worldH:max(56.25vw,100svh)}.world{left:calc(50% - var(--worldW)*.25)}.scene-title{top:13%;left:50%;width:96%;color:#fff9e6;text-shadow:0 2px 6px #172f1c,0 1px 24px #2d482d;}.scene-title p,.scene-title small{color:#fff7dd}.scene-title strong{font-size:clamp(32px,10vw,58px)}.mascot-flight{left:26%;bottom:17%;width:178px;height:178px}.opening .mascot-flight{left:50%;bottom:36%;transform:translate(-50%,0) scale(.30)}.guide{width:94px;height:94px}.scene-bottom{bottom:5%}}
+@media(max-height:650px) and (min-width:701px){.scene-title{top:14%}.mascot-flight{width:170px;height:170px;left:43%;bottom:10%}.opening .mascot-flight{left:77%;top:auto;bottom:36%}.scene-bottom{bottom:3%}}
+@media(prefers-reduced-motion:reduce){.world,.wood-door,.mascot-flight,.pollen i{animation:none!important;transition:none!important}}
+.wood-door{background-image:url("world.jpg");background-size:2600% 320%;background-position:85% 44%;box-shadow:inset 6px 0 11px #25312655,inset -4px 0 8px #1c2d2445;filter:saturate(.85) brightness(.89)}.wood-door .door-brace,.wood-door .door-ring{display:none}
+.scene-bottom>span,.scene-bottom>span span{color:#fdf8df;text-shadow:0 1px 8px #192b19}
+.greeting{border-radius:13px 13px 13px 3px}
 </style></head>
 <body>
 <div class="shell">
 <header><a class="logo" href="./" aria-label="HU 首页 / Home">HU<span>.</span></a><span class="mini">个人空间 / <span lang="en">PERSONAL SPACE</span></span></header>
 <main id="main" tabindex="-1"><section class="hero" aria-labelledby="title"><p class="eyebrow">你好，世界 / <span lang="en">HELLO, WORLD</span></p><h1 id="title">HU<span>.</span></h1><h2>保持好奇，持续创造。</h2><p class="translation" lang="en">Stay curious. Keep creating.</p><p class="intro-copy">一个关于探索、思考与创造的个人空间。</p><div class="sig" aria-hidden="true">葫</div></section></main>
-<footer><span>© 2027 HU. · <span lang="en">In progress.</span></span><div class="footer-actions"><button id="replay" class="small-btn" type="button">重游仙境 / Enter again</button><button id="guide-toggle" class="small-btn" type="button" aria-pressed="true">隐藏小符宝 / Hide guide</button><a href="https://github.com/Louis-da/HU">SOURCE ↗</a></div></footer>
+<footer><span>© 2027 HU. · <span lang="en">In progress.</span></span><div class="footer-actions"><button id="replay" class="small-btn" type="button">重游奇遇 / Enter again</button><button id="guide-toggle" class="small-btn" type="button" aria-pressed="true">隐藏小符宝 / Hide guide</button><a href="https://github.com/Louis-da/HU">SOURCE ↗</a></div></footer>
 </div>
-<section id="entrance" hidden aria-label="东方仙境迎宾 / Eastern wonderland welcome">
-<svg class="landscape" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8e3e0"/><stop offset=".55" stop-color="#ecebdc"/><stop offset="1" stop-color="#e7dfc5"/></linearGradient><linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#729286"/><stop offset="1" stop-color="#c6cdb3" stop-opacity=".12"/></linearGradient><linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#416f61"/><stop offset="1" stop-color="#abbba5" stop-opacity=".18"/></linearGradient><radialGradient id="moon"><stop stop-color="#fffbea"/><stop offset=".8" stop-color="#fff3ce"/><stop offset="1" stop-color="#f1dfb7"/></radialGradient><filter id="haze"><feGaussianBlur stdDeviation="13"/></filter></defs>
-<rect width="1440" height="900" fill="url(#sky)"/><circle cx="1037" cy="160" r="105" fill="url(#moon)" opacity=".84"/><circle cx="1037" cy="160" r="142" fill="#fff5dc" opacity=".18" filter="url(#haze)"/>
-<path d="M0 444 62 372 128 286 178 230 233 332 287 320 331 245 375 179 408 251 454 335 490 280 530 230 580 309 633 365 710 420 777 340 836 257 871 179 916 246 973 330 1009 298 1080 361 1140 277 1192 198 1240 291 1293 271 1360 355 1440 398V900H0Z" fill="url(#far)" opacity=".48"/>
-<path d="M0 465 87 355 139 431 190 395 250 490 302 425 344 360 388 426 422 411 463 458 499 427 566 525 619 506 676 580 745 554 823 456 867 391 908 435 953 400 1009 465 1087 369 1132 435 1173 461 1240 331 1283 370 1340 306 1402 392 1440 376V900H0Z" fill="url(#far)" opacity=".74"/>
-<path d="M0 612 80 515 143 398 185 438 240 550 282 500 336 578 401 638 491 630 532 702 599 735 700 800 0 900Z" fill="url(#near)" opacity=".8"/><path d="M1440 485 1382 441 1337 374 1296 468 1248 518 1217 479 1159 557 1111 592 1065 671 978 704 889 792 1440 900Z" fill="url(#near)" opacity=".72"/>
-<g fill="#f8f5e9" opacity=".65" filter="url(#haze)" class="cloud-drift"><ellipse cx="300" cy="535" rx="330" ry="28"/><ellipse cx="1110" cy="552" rx="290" ry="31"/><ellipse cx="720" cy="668" rx="490" ry="24"/><ellipse cx="310" cy="710" rx="350" ry="34"/><ellipse cx="1120" cy="752" rx="340" ry="42"/></g>
-<path d="M0 781Q210 735 430 791T855 790T1440 783V900H0Z" fill="#ece6d3" opacity=".9"/><path d="M0 836Q330 785 604 844T1120 819T1440 815V900H0Z" fill="#f5f0df" opacity=".9"/>
-<g stroke="#51665a" fill="none" stroke-linecap="round" opacity=".55"><path d="M1130 211q12-9 24 0q12-9 24 0M1179 227q7-6 15 0q7-6 15 0" stroke-width="1.7"/></g>
-</svg>
+<section id="entrance" hidden aria-label="奇遇之门 / A world of wonder">
+<div class="world" id="world" aria-hidden="true">
+<img class="world-art" src="world.jpg" alt="" width="1600" height="900" fetchpriority="high">
+<div class="portal"><div class="portal-light"></div><div class="wood-door"><div class="door-brace top"></div><div class="door-brace bottom"></div><div class="door-ring"></div></div></div>
+<div class="pollen" aria-hidden="true"><i style="--x:6%;--y:19%;--d:5s;--delay:-0s"></i><i style="--x:23%;--y:32%;--d:7s;--delay:-0.7s"></i><i style="--x:40%;--y:45%;--d:9s;--delay:-1.4s"></i><i style="--x:57%;--y:58%;--d:11s;--delay:-2.0999999999999996s"></i><i style="--x:74%;--y:71%;--d:13s;--delay:-2.8s"></i><i style="--x:91%;--y:84%;--d:5s;--delay:-3.5s"></i><i style="--x:20%;--y:29%;--d:7s;--delay:-4.199999999999999s"></i><i style="--x:37%;--y:42%;--d:9s;--delay:-4.8999999999999995s"></i><i style="--x:54%;--y:55%;--d:11s;--delay:-5.6s"></i><i style="--x:71%;--y:68%;--d:13s;--delay:-6.3s"></i><i style="--x:88%;--y:81%;--d:5s;--delay:-7s"></i><i style="--x:17%;--y:26%;--d:7s;--delay:-7.699999999999999s"></i><i style="--x:34%;--y:39%;--d:9s;--delay:-8.399999999999999s"></i><i style="--x:51%;--y:52%;--d:11s;--delay:-9.1s"></i></div>
+</div>
 <div class="scene-top"><span class="logo">HU<span>.</span></span><button id="skip" class="skip" type="button">跳过 / Skip ↗</button></div>
-<div class="scene-title"><p>一道门，另一片天地</p><strong>初见 · 仙境</strong><small lang="en">ENTER THE WONDERLAND</small></div>
-<div class="temple" aria-hidden="true"><div class="roof"></div><div class="gate-frame"><div class="door left"></div><div class="door right"></div></div><div class="lintel">云间境</div></div>
-<div class="stair" aria-hidden="true"></div>
-<div class="mascot-flight" id="flight"><img id="mascot-fallback" src="mascot-small.jpg" width="384" height="384" alt="小符宝·糯糯版"><canvas id="mascot" aria-label="乘祥云的小符宝三维导游 / 3D mascot on a cloud"></canvas><div class="greeting" id="greeting" aria-live="polite"><b>欢迎光临！跟我来呀。</b><small lang="en">Welcome! Follow me.</small></div></div>
-<div class="scene-bottom"><button id="enter" class="enter" type="button">随我入境 / <span lang="en" style="color:inherit;font-size:inherit">Enter</span> →</button><span>开启你的探索之旅 / <span lang="en">BEGIN THE JOURNEY</span></span></div>
+<div class="scene-title"><p>好奇心，带你去远方</p><strong>初见 · 奇遇</strong><small lang="en">A WORLD OF WONDER</small></div>
+
+<div class="mascot-flight" id="flight"><img id="mascot-fallback" src="mascot-small.jpg" width="384" height="384" alt="小符宝·糯糯版"><canvas id="mascot" aria-label="乘祥云的小符宝三维导游 / 3D mascot on a cloud"></canvas><div class="greeting" id="greeting" aria-live="polite"><b>欢迎光临！我带你进去。</b><small lang="en">Welcome! Follow me.</small></div></div>
+<div class="scene-bottom"><button id="enter" class="enter" type="button">跟我来 / <span lang="en" style="color:inherit;font-size:inherit">Enter</span> →</button><span>一步，便是新的世界 / <span lang="en">BEGIN THE JOURNEY</span></span></div>
 </section>
 <div class="guide" id="guide" hidden aria-label="小符宝随行导游"><span id="guide-tip" class="guide-tip" role="status">一起探索吧 / Explore!</span></div>
-<script src="mascot.js?v=2" defer></script>
+<script type="module" src="guide.bundle.js?v=3"></script>
 </body></html>
