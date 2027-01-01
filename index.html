@@ -1,112 +1,90 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
-<meta name="description" content="HU · 个人空间 / Personal space">
-<meta name="theme-color" content="#f7f6f2">
-<title>HU. | 个人空间 · Personal Space</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2322211f'/%3E%3Ctext x='10' y='44' fill='%23f7f6f2' font-size='32' font-family='Georgia'%3EH.%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"HU","url":"https://aiyunsf.com/","inLanguage":["zh-CN","en"],"description":"HU · 个人空间 / Personal space"}</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f5ee">
+<meta name="description" content="HU，关于探索、思考与创造的个人空间。HU — a personal space for curiosity and creation.">
+<title>HU. | 个人空间 · Personal Space</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232c382f'/%3E%3Ctext x='9' y='44' fill='%23f7f5ee' font-family='Georgia' font-size='32'%3EH.%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"HU","url":"https://aiyunsf.com/","inLanguage":["zh-CN","en"],"description":"HU — 个人空间 / Personal Space"}</script>
 <style>
-:root{--paper:#f7f6f2;--ink:#22211f;--muted:#737169;--rule:#dedbd2;--accent:#b3563d;--art-a:#b75b42;--art-b:#e8b38f;--art-c:#56544a;--art-light:#f6ded0;--mx:0px;--my:0px}
-*{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}button{font:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
-.shell{width:min(100% - 88px,1376px);margin:auto;min-height:100svh;display:flex;flex-direction:column}
-header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 0;border-bottom:1px solid var(--rule)}
-.brand{font-family:Georgia,serif;letter-spacing:-.12em;font-weight:700;line-height:1;font-size:30px;padding-right:4px}
-.brand i{font-style:normal;color:var(--accent)}
-.top-caption{display:flex;align-items:center;gap:9px;letter-spacing:.12em;font-size:10px;color:var(--muted);text-transform:uppercase}
-.dot{width:6px;height:6px;background:var(--accent);border-radius:50%}
-main{flex:1;display:flex;align-items:center;min-height:620px}
-.hero{width:100%;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(32px,5vw,90px);padding:56px 0}
-.kicker{display:flex;align-items:center;gap:12px;color:var(--accent);font-size:11px;font-weight:600;letter-spacing:.14em;margin:0 0 28px}
-.kicker:before{content:"";width:28px;height:1px;background:var(--accent)}
-h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:clamp(63px,9.5vw,142px);font-weight:400;letter-spacing:-.085em;line-height:.91;margin:0}
-h1 span{display:block;color:var(--accent);font-size:.86em}
-.cn{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:600;font-size:clamp(23px,2.6vw,36px);letter-spacing:.04em;margin:36px 0 8px}
-.en{font-size:13px;letter-spacing:.06em;color:var(--muted);line-height:1.7;margin:0}
-.description{font-size:15px;line-height:1.9;letter-spacing:.02em;margin:28px 0 0;color:var(--muted);max-width:320px}
-.art{position:relative;isolation:isolate;margin:0;min-width:0;aspect-ratio:1/1.045;max-width:620px;width:100%;justify-self:end;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding:20px 24px 18px;border:1px solid var(--rule);border-radius:2px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#fffdf8 0%,#f1ede5 66%,#ede8de 100%)}
-.art:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.36;background-image:linear-gradient(90deg,#8d85760c 1px,transparent 1px),linear-gradient(#8d85760c 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,#000,transparent 78%)}
-.art-head,.art-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:2}
-.art-head{font-size:10px;color:var(--muted);letter-spacing:.13em}
-.art-head b{font-weight:600;color:var(--ink)}
-.art-stage{position:absolute;inset:48px 0 43px;display:grid;place-items:center;pointer-events:none}
-.art-svg{width:100%;max-height:100%;overflow:visible;transform:translate(var(--mx),var(--my));transition:transform .32s cubic-bezier(.2,.7,.3,1)}
-.art-orbit{transform-origin:50% 50%;transform-box:fill-box;animation:drift 15s ease-in-out infinite alternate}
-.art-orbit ellipse,.art-orbit path{transition:stroke .6s,fill .6s}
-.art-core{transform-origin:center;animation:breathe 7s ease-in-out infinite}
-.art[data-mode="2"]{--art-a:#356f78;--art-b:#a4c9c7;--art-c:#344c64;--art-light:#d4e9e6}
-.art[data-mode="3"]{--art-a:#7564a5;--art-b:#d1b9e5;--art-c:#503d64;--art-light:#ebe2f2}
-.art[data-paused="true"] .art-orbit,.art[data-paused="true"] .art-core{animation-play-state:paused}
-@keyframes drift{0%{transform:rotate(-9deg) scale(.97)}100%{transform:rotate(14deg) scale(1.025)}}
-@keyframes breathe{50%{transform:scale(1.065)}}
-.art-foot{align-items:flex-end}.figure-label{font-size:10px;line-height:1.6;letter-spacing:.06em;color:var(--muted)}
-.figure-label strong{color:var(--ink);display:block;font-size:12px;font-weight:500;letter-spacing:.02em}
-.controls{display:flex;align-items:center;gap:7px}
-.control{border:1px solid #d2cdc2;border-radius:999px;padding:8px 11px;background:#f8f6f0cc;color:var(--ink);cursor:pointer;font-size:10px;white-space:nowrap;transition:background .2s,color .2s,border .2s,transform .2s}
-.control:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px)}
-.control:active{transform:translateY(0)}.control:disabled{display:none}
-footer{display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--rule);padding:22px 0 28px;color:var(--muted);font-size:11px;letter-spacing:.06em}
-.footer-right{display:flex;align-items:center;gap:14px}.footer-right a:hover{color:var(--accent)}
-@media(min-width:1400px){.shell{width:min(100% - 120px,1376px)}}
-@media(max-width:850px){.shell{width:calc(100% - 44px)}header{padding:24px 0}main{min-height:unset;align-items:initial}.hero{grid-template-columns:1fr;gap:42px;padding:52px 0 40px}.art{justify-self:center;max-width:550px}.cn{margin-top:28px}.description{margin-top:20px}h1{font-size:clamp(75px,16vw,128px)}}
-@media(max-width:420px){.shell{width:calc(100% - 32px)}.art{padding:14px 13px 12px;aspect-ratio:1/1.16}.art-stage{inset:35px -12px 43px}.top-caption{font-size:9px}.controls{gap:4px}.control{padding:7px 8px;font-size:9px}.figure-label{font-size:9px}footer{align-items:flex-start;flex-wrap:wrap;padding:18px 0}.hero{padding-top:44px;gap:34px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}.art-svg{transform:none}}
-</style>
-</head>
+:root{--paper:#f7f5ee;--ink:#28342f;--soft:#767b6b;--gold:#a67045;--line:#dedbd0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit}a{text-decoration:none}button{cursor:pointer}button:focus-visible,a:focus-visible,main:focus-visible{outline:2px solid var(--gold);outline-offset:5px}button:disabled{cursor:default}
+[hidden]{display:none!important}
+.shell{width:min(100% - 88px,1240px);margin:auto;min-height:100svh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:30px 0;border-bottom:1px solid var(--line)}
+.logo{font:700 31px/1 Georgia,serif;letter-spacing:-.10em}.logo span{color:var(--gold)}
+.mini{font-size:10px;letter-spacing:.12em;color:var(--soft);text-transform:uppercase}
+main{flex:1;display:grid;place-items:center;outline:none;padding:55px 0}.hero{text-align:center;max-width:860px;margin:auto}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.17em;margin:0 0 36px}
+h1{font:400 clamp(70px,14vw,190px)/.86 Georgia,serif;letter-spacing:-.09em;margin:0}
+h1 span{color:var(--gold)}h2{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:500;font-size:clamp(22px,3.2vw,37px);letter-spacing:.13em;margin:33px 0 12px}
+.translation{font-size:15px;letter-spacing:.04em;color:var(--soft);margin:0}.intro-copy{color:var(--soft);font-size:14px;line-height:1.9;margin:28px auto 0;max-width:410px}
+.sig{margin:32px auto 0;width:35px;height:35px;border:1px solid #a75c42;border-radius:2px;display:grid;place-items:center;color:#a75c42;font:21px "Songti SC",serif;transform:rotate(-5deg)}
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:19px 0 26px;font-size:11px;color:var(--soft)}
+.footer-actions{display:flex;flex-wrap:wrap;gap:18px;align-items:center}.small-btn{border:0;background:none;padding:6px 0;color:var(--soft);font-size:11px}.small-btn:hover{color:var(--gold)}
+#entrance{position:fixed;inset:0;z-index:10;background:linear-gradient(180deg,#dce4df,#f1edde 66%,#e7e1ce);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:space-between;}
+.intro-active{overflow:hidden}.intro-active .shell{visibility:hidden}
+.landscape{position:absolute;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+#entrance:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,#fff8de40,transparent 60%);box-shadow:inset 0 -50px 100px #efe8d655}
+.scene-top{position:relative;width:min(calc(100% - 64px),1280px);margin:25px auto 0;display:flex;align-items:center;justify-content:space-between;z-index:4}
+.scene-top .logo{font-size:29px}.skip{color:#526159;background:#f6f4e8a8;border:1px solid #788b7655;border-radius:999px;padding:9px 15px;font-size:11px}
+.scene-title{text-align:center;position:absolute;top:10%;left:50%;transform:translateX(-50%);z-index:2;width:95%;color:#344b3f}
+.scene-title p{margin:0 0 10px;color:#7a8c72;letter-spacing:.24em;font-size:10px}.scene-title strong{display:block;font:400 clamp(37px,6.2vw,78px)/1.1 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.21em;text-indent:.21em}
+.scene-title small{display:block;font:12px Georgia,serif;letter-spacing:.22em;margin-top:13px;color:#657963}
+.temple{position:absolute;left:50%;top:41%;transform:translate(-50%,-13%);width:clamp(208px,25vw,340px);height:clamp(246px,31vw,411px);z-index:1;filter:drop-shadow(0 14px 13px #5d604a38)}
+.roof{position:absolute;top:0;left:-11%;width:122%;height:25%;background:linear-gradient(180deg,#b3ac7b,#596a56 30%,#304a40 85%);clip-path:polygon(0 76%,15% 66%,35% 29%,44% 19%,50% 0,56% 19%,65% 29%,85% 66%,100% 76%,93% 94%,7% 94%)}
+.roof:after{content:"";position:absolute;left:5%;right:5%;top:76%;height:6px;background:#b89964;border-bottom:2px solid #42574a}
+.gate-frame{position:absolute;left:9%;right:9%;top:22%;bottom:0;border:12px solid #6c7051;box-shadow:inset 0 0 0 3px #c2a16d,0 0 0 2px #b3a17c;background:linear-gradient(180deg,#f4e6bd,#f9f3df 70%,#fdfaf1);perspective:550px;perspective-origin:50% 50%}
+.gate-frame:before,.gate-frame:after{content:"";position:absolute;top:-9%;bottom:-1%;width:9%;background:linear-gradient(90deg,#8f8061,#c6b38a 42%,#817451);box-shadow:0 0 0 1px #756e52;z-index:3}.gate-frame:before{left:-12%}.gate-frame:after{right:-12%}
+.lintel{position:absolute;left:21%;right:21%;top:20%;height:12%;display:grid;place-items:center;color:#e5d4a8;background:#3e584a;border:2px solid #bfaa74;font-family:"Songti SC",serif;letter-spacing:.23em;z-index:4;font-size:clamp(13px,2vw,21px);box-shadow:0 3px 7px #283b3750}
+.door{position:absolute;top:12%;bottom:0;width:50%;background:repeating-linear-gradient(90deg,transparent 0 21px,#50342c38 21px 23px),linear-gradient(110deg,#986d53,#674c3c);border:2px solid #b49a66;box-shadow:inset 0 0 0 6px #6a503b;border-bottom-width:5px;transition:transform 1.2s cubic-bezier(.25,.6,.2,1);backface-visibility:hidden;z-index:1}
+.door.left{left:0;transform-origin:left center}.door.right{right:0;transform-origin:right center}.door:after{content:"";position:absolute;top:46%;width:17px;height:19px;background:radial-gradient(ellipse,#412b25 24%,#d7b071 30%,#bd935c 51%,#513627 55%,#f0c27a 66%,#906738 73%);border-radius:50%}
+.door.left:after{right:9px}.door.right:after{left:9px}.opening .door.left{transform:rotateY(-112deg)}.opening .door.right{transform:rotateY(112deg)}
+.stair{position:absolute;top:calc(41% + clamp(215px,27vw,355px));left:50%;width:clamp(250px,42vw,600px);height:clamp(80px,16vh,160px);transform:translateX(-50%);z-index:0;clip-path:polygon(33% 0,67% 0,100% 100%,0 100%);background:repeating-linear-gradient(0deg,#a8ab9559 0 4px,#d5d0b9 5px 17px,#e4e0cb 18px 26px);filter:drop-shadow(0 7px 9px #665a4050)}
+.mascot-flight{position:absolute;left:clamp(1%,24vw,36%);top:49%;width:clamp(180px,23vw,312px);height:clamp(180px,23vw,312px);z-index:3;transform:translateX(-20%);animation:arrive 1.3s cubic-bezier(.16,.86,.35,1) both;transition:left 1.3s,top 1.3s,transform 1.3s,opacity .4s;}
+@keyframes arrive{from{opacity:0;transform:translate(-85%,18%) scale(.68)}to{opacity:1;transform:translate(-20%,0) scale(1)}}
+.opening .mascot-flight{left:50%;top:42%;transform:translate(-50%,-3%) scale(.55);opacity:.75}
+#mascot,#mascot-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#mascot{display:none}#mascot-fallback{border-radius:47%;mix-blend-mode:multiply;filter:drop-shadow(0 9px 9px #5d604a25);animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-5px)}}.greeting{position:absolute;left:50%;top:-12%;transform:translate(-50%,10px);background:#fffcf0e9;color:#445e48;border:1px solid #a3ac8b90;border-radius:14px 14px 14px 1px;padding:10px 14px;text-align:center;min-width:150px;opacity:0;transition:opacity .45s,transform .45s;white-space:nowrap;box-shadow:0 5px 22px #61705817}
+.greeting.speak{opacity:1;transform:translate(-50%,0)}.greeting b,.greeting small{display:block}.greeting b{font-size:13px;font-weight:600}.greeting small{font-size:10px;color:#7e806e;margin-top:4px}
+.scene-bottom{position:absolute;z-index:5;bottom:5%;display:flex;flex-direction:column;align-items:center;gap:9px}
+.enter{border:1px solid #5d725c;border-radius:999px;color:#fff9e8;background:#405a49;box-shadow:0 7px 28px #364b4040;padding:13px 25px;font-size:14px;font-weight:500;letter-spacing:.08em;transition:background .2s,transform .2s}
+.enter:hover{background:#2b4437;transform:translateY(-2px)}.scene-bottom span{font-size:10px;letter-spacing:.10em;color:#667a65}
+.opening .scene-title,.opening .scene-bottom,.opening .scene-top{opacity:0;transition:opacity .5s}
+.opening{animation:cross 1.55s ease-in forwards}@keyframes cross{0%,55%{opacity:1}100%{opacity:0;transform:scale(1.13)}}
+.cloud-drift{animation:cloud 17s ease-in-out infinite alternate}@keyframes cloud{to{transform:translateX(45px)}}
+.guide{position:fixed;z-index:6;width:116px;height:116px;right:16px;bottom:25px;pointer-events:none;transition:transform .13s linear;will-change:transform;filter:drop-shadow(0 3px 10px #806e4c20)}
+.guide-tip{position:absolute;top:-12px;right:4px;background:#fffdf4e8;border:1px solid var(--line);border-radius:13px;padding:5px 9px;font-size:10px;color:#657963;white-space:nowrap;opacity:0;transition:opacity .2s}
+.guide-tip.on{opacity:1}.guide.jump{animation:guidehop .45s ease-out}@keyframes guidehop{35%{margin-bottom:14px}}
+@media(max-width:700px){.shell{width:calc(100% - 36px)}header{padding:22px 0}footer{flex-wrap:wrap}.scene-top{width:calc(100% - 32px);margin-top:18px}.scene-title{top:13%}.temple{top:40%;height:240px;width:205px}.stair{top:calc(40% + 208px)}.mascot-flight{left:19%;top:53%;width:170px;height:170px}.greeting{top:-18%;padding:7px 9px}.greeting b{font-size:11px}.greeting small{font-size:9px}.scene-bottom{bottom:6%}.guide{width:86px;height:86px;right:8px;bottom:16px}.hero{padding-bottom:35px}}
+@media(max-height:650px) and (min-width:701px){.scene-title{top:8%}.scene-title strong{font-size:38px}.temple{top:39%;width:205px;height:256px}.stair{top:calc(39% + 217px);height:70px}.mascot-flight{height:165px;width:165px;top:52%;left:31%}.scene-bottom{bottom:3%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}}
+</style></head>
 <body>
 <div class="shell">
-<header><a class="brand" href="./" aria-label="HU 首页 / Home">HU<i>.</i></a><div class="top-caption"><span class="dot" aria-hidden="true"></span><span>个人空间 <span lang="en">/ PERSONAL SPACE</span></span></div></header>
-<main id="main">
-<section class="hero" aria-labelledby="title">
-<div class="hero-copy">
-<p class="kicker"><span>你好，世界</span><span lang="en">HELLO, WORLD.</span></p>
-<h1 id="title">Stay<br>curious<span>.</span></h1>
-<h2 class="cn">保持好奇，持续创造。</h2>
-<p class="en" lang="en">Stay curious. Keep creating.</p>
-<p class="description">一个关于探索、思考与创造的个人空间。</p>
+<header><a class="logo" href="./" aria-label="HU 首页 / Home">HU<span>.</span></a><span class="mini">个人空间 / <span lang="en">PERSONAL SPACE</span></span></header>
+<main id="main" tabindex="-1"><section class="hero" aria-labelledby="title"><p class="eyebrow">你好，世界 / <span lang="en">HELLO, WORLD</span></p><h1 id="title">HU<span>.</span></h1><h2>保持好奇，持续创造。</h2><p class="translation" lang="en">Stay curious. Keep creating.</p><p class="intro-copy">一个关于探索、思考与创造的个人空间。</p><div class="sig" aria-hidden="true">葫</div></section></main>
+<footer><span>© 2027 HU. · <span lang="en">In progress.</span></span><div class="footer-actions"><button id="replay" class="small-btn" type="button">重游仙境 / Enter again</button><button id="guide-toggle" class="small-btn" type="button" aria-pressed="true">隐藏小符宝 / Hide guide</button><a href="https://github.com/Louis-da/HU">SOURCE ↗</a></div></footer>
 </div>
-<figure class="art" id="art" data-mode="1" data-paused="false" aria-labelledby="art-caption">
-<div class="art-head"><span><b>01</b> / 03</span><span lang="en">INTERACTIVE STUDY — 2027</span></div>
-<div class="art-stage">
-<svg class="art-svg" viewBox="0 0 520 480" role="img" aria-labelledby="art-title art-desc">
-<title id="art-title">生长 / Growth</title><desc id="art-desc">由交叠的轨道、光影和线条构成的抽象雕塑。/ An abstract orbital sculpture made of overlapping curves and light.</desc>
-<defs>
-<radialGradient id="light" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fffdf7"/><stop offset=".43" stop-color="var(--art-light)"/><stop offset="1" stop-color="var(--art-a)"/></radialGradient>
-<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--art-c)"/><stop offset=".48" stop-color="var(--art-a)"/><stop offset="1" stop-color="var(--art-b)"/></linearGradient>
-<filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
-</defs>
-<ellipse cx="260" cy="418" rx="122" ry="17" fill="#514335" opacity=".13" filter="url(#shadow)"/>
-<circle cx="260" cy="237" r="159" fill="none" stroke="#c6bfb1" stroke-width=".7" stroke-dasharray="1 8"/>
-<circle cx="260" cy="237" r="193" fill="none" stroke="#c6bfb1" stroke-width=".7" opacity=".7"/>
-<g class="art-core"><circle cx="260" cy="237" r="77" fill="url(#light)" opacity=".92"/><circle cx="237" cy="214" r="28" fill="#fffdf9" opacity=".15" filter="url(#shadow)"/></g>
-<g class="art-orbit" fill="none" stroke="url(#stroke)" stroke-width="1.45">
-<ellipse cx="260" cy="237" rx="171" ry="47" transform="rotate(-25 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="174" ry="52" transform="rotate(-16 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="177" ry="57" transform="rotate(-7 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="180" ry="62" transform="rotate(2 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="171" ry="67" transform="rotate(11 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="174" ry="47" transform="rotate(20 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="177" ry="52" transform="rotate(29 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="180" ry="57" transform="rotate(38 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="171" ry="62" transform="rotate(47 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="174" ry="67" transform="rotate(56 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="177" ry="47" transform="rotate(65 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="180" ry="52" transform="rotate(74 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="171" ry="57" transform="rotate(83 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="174" ry="62" transform="rotate(92 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="177" ry="67" transform="rotate(101 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="180" ry="47" transform="rotate(110 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="171" ry="52" transform="rotate(119 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="174" ry="57" transform="rotate(128 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="177" ry="62" transform="rotate(137 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="180" ry="67" transform="rotate(146 260 237)" opacity="0.88"/>
-<ellipse cx="260" cy="237" rx="184" ry="57" transform="rotate(-31 260 237)" stroke="var(--art-a)" stroke-width="3.4" opacity=".8"/>
-<ellipse cx="260" cy="237" rx="176" ry="61" transform="rotate(62 260 237)" stroke="var(--art-b)" stroke-width="4.3" opacity=".8"/>
-</g>
-<circle cx="122" cy="151" r="6" fill="var(--art-a)"/><circle cx="421" cy="304" r="4" fill="var(--art-c)"/>
-<path d="M55 237h14m-7-7v14m397-14h14m-7-7v14" stroke="#a49b8a" fill="none" stroke-width=".8"/>
+<section id="entrance" hidden aria-label="东方仙境迎宾 / Eastern wonderland welcome">
+<svg class="landscape" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8e3e0"/><stop offset=".55" stop-color="#ecebdc"/><stop offset="1" stop-color="#e7dfc5"/></linearGradient><linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#729286"/><stop offset="1" stop-color="#c6cdb3" stop-opacity=".12"/></linearGradient><linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#416f61"/><stop offset="1" stop-color="#abbba5" stop-opacity=".18"/></linearGradient><radialGradient id="moon"><stop stop-color="#fffbea"/><stop offset=".8" stop-color="#fff3ce"/><stop offset="1" stop-color="#f1dfb7"/></radialGradient><filter id="haze"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<rect width="1440" height="900" fill="url(#sky)"/><circle cx="1037" cy="160" r="105" fill="url(#moon)" opacity=".84"/><circle cx="1037" cy="160" r="142" fill="#fff5dc" opacity=".18" filter="url(#haze)"/>
+<path d="M0 444 62 372 128 286 178 230 233 332 287 320 331 245 375 179 408 251 454 335 490 280 530 230 580 309 633 365 710 420 777 340 836 257 871 179 916 246 973 330 1009 298 1080 361 1140 277 1192 198 1240 291 1293 271 1360 355 1440 398V900H0Z" fill="url(#far)" opacity=".48"/>
+<path d="M0 465 87 355 139 431 190 395 250 490 302 425 344 360 388 426 422 411 463 458 499 427 566 525 619 506 676 580 745 554 823 456 867 391 908 435 953 400 1009 465 1087 369 1132 435 1173 461 1240 331 1283 370 1340 306 1402 392 1440 376V900H0Z" fill="url(#far)" opacity=".74"/>
+<path d="M0 612 80 515 143 398 185 438 240 550 282 500 336 578 401 638 491 630 532 702 599 735 700 800 0 900Z" fill="url(#near)" opacity=".8"/><path d="M1440 485 1382 441 1337 374 1296 468 1248 518 1217 479 1159 557 1111 592 1065 671 978 704 889 792 1440 900Z" fill="url(#near)" opacity=".72"/>
+<g fill="#f8f5e9" opacity=".65" filter="url(#haze)" class="cloud-drift"><ellipse cx="300" cy="535" rx="330" ry="28"/><ellipse cx="1110" cy="552" rx="290" ry="31"/><ellipse cx="720" cy="668" rx="490" ry="24"/><ellipse cx="310" cy="710" rx="350" ry="34"/><ellipse cx="1120" cy="752" rx="340" ry="42"/></g>
+<path d="M0 781Q210 735 430 791T855 790T1440 783V900H0Z" fill="#ece6d3" opacity=".9"/><path d="M0 836Q330 785 604 844T1120 819T1440 815V900H0Z" fill="#f5f0df" opacity=".9"/>
+<g stroke="#51665a" fill="none" stroke-linecap="round" opacity=".55"><path d="M1130 211q12-9 24 0q12-9 24 0M1179 227q7-6 15 0q7-6 15 0" stroke-width="1.7"/></g>
 </svg>
-</div>
-<figcaption class="art-foot" id="art-caption"><div class="figure-label"><strong>生长 <span lang="en">/ Growth</span></strong>数字艺术实验 · <span lang="en">ART STUDY</span></div><div class="controls"><button class="control" id="motion" type="button" aria-pressed="false">暂停 / Pause</button><button class="control" id="color" type="button">换色 / Shift ↗</button></div></figcaption>
-</figure>
+<div class="scene-top"><span class="logo">HU<span>.</span></span><button id="skip" class="skip" type="button">跳过 / Skip ↗</button></div>
+<div class="scene-title"><p>一道门，另一片天地</p><strong>初见 · 仙境</strong><small lang="en">ENTER THE WONDERLAND</small></div>
+<div class="temple" aria-hidden="true"><div class="roof"></div><div class="gate-frame"><div class="door left"></div><div class="door right"></div></div><div class="lintel">云间境</div></div>
+<div class="stair" aria-hidden="true"></div>
+<div class="mascot-flight" id="flight"><img id="mascot-fallback" src="mascot-small.jpg" width="384" height="384" alt="小符宝·糯糯版"><canvas id="mascot" aria-label="乘祥云的小符宝三维导游 / 3D mascot on a cloud"></canvas><div class="greeting" id="greeting" aria-live="polite"><b>欢迎光临！跟我来呀。</b><small lang="en">Welcome! Follow me.</small></div></div>
+<div class="scene-bottom"><button id="enter" class="enter" type="button">随我入境 / <span lang="en" style="color:inherit;font-size:inherit">Enter</span> →</button><span>开启你的探索之旅 / <span lang="en">BEGIN THE JOURNEY</span></span></div>
 </section>
-</main>
-<footer><div>© 2027 HU. <span lang="en">— In progress.</span></div><div class="footer-right"><span>中国 · <span lang="en">CHINA</span></span><a href="https://github.com/Louis-da/HU" aria-label="GitHub 源代码">SOURCE ↗</a></div></footer>
-</div>
-<script>
-(()=>{const art=document.getElementById('art'),motion=document.getElementById('motion'),color=document.getElementById('color'),counter=art.querySelector('.art-head b');let mode=1;
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduced.matches;
-function sync(){art.dataset.paused=String(paused);motion.setAttribute('aria-pressed',String(paused));motion.textContent=paused?'播放 / Play':'暂停 / Pause';}
-sync();motion.addEventListener('click',()=>{paused=!paused;sync();if(paused){art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px')}});
-color.addEventListener('click',()=>{mode=mode%3+1;art.dataset.mode=String(mode);counter.textContent=String(mode).padStart(2,'0')});
-art.addEventListener('pointermove',e=>{if(paused||reduced.matches||e.pointerType==='touch')return;const r=art.getBoundingClientRect();art.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5)*26+'px');art.style.setProperty('--my',((e.clientY-r.top)/r.height-.5)*26+'px')});
-art.addEventListener('pointerleave',()=>{art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px')});})();
-</script>
-</body>
-</html>
+<div class="guide" id="guide" hidden aria-label="小符宝随行导游"><span id="guide-tip" class="guide-tip" role="status">一起探索吧 / Explore!</span></div>
+<script src="mascot.js" defer></script>
+</body></html>
