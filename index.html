@@ -1,17 +1,112 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="HU 个人网站"><title>HU | 个人空间</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="HU · 个人空间 / Personal space">
+<meta name="theme-color" content="#f7f6f2">
+<title>HU. | 个人空间 · Personal Space</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2322211f'/%3E%3Ctext x='10' y='44' fill='%23f7f6f2' font-size='32' font-family='Georgia'%3EH.%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"HU","url":"https://aiyunsf.com/","inLanguage":["zh-CN","en"],"description":"HU · 个人空间 / Personal space"}</script>
 <style>
-:root{--bg:#f8f6f0;--ink:#292923;--muted:#73716a;--accent:#a25a3e;--line:#dcd8ce}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC",sans-serif}
-.wrap{width:min(100% - 48px,960px);margin:auto;min-height:100svh;display:flex;flex-direction:column}
-header{display:flex;align-items:center;justify-content:space-between;padding:33px 0;border-bottom:1px solid var(--line)}
-.logo{font-family:Georgia,serif;font-weight:700;font-size:27px;letter-spacing:-1px}.label{color:var(--muted);font-size:12px;letter-spacing:.12em}
-main{flex:1;display:grid;align-content:center;padding:70px 0 100px}.eyebrow{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.18em}
-h1{font-family:Georgia,"Songti SC",serif;font-size:clamp(84px,20vw,220px);letter-spacing:-.075em;line-height:.95;font-weight:400;margin:25px 0 30px}
-h2{font-size:clamp(21px,4vw,32px);font-weight:500;margin:0 0 12px}.note{color:var(--muted);line-height:1.8;margin:0}
-footer{padding:24px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px}
-@media(max-width:420px){.wrap{width:calc(100% - 36px)}header{padding:22px 0}main{padding:56px 0}footer{flex-wrap:wrap}}
-</style></head>
-<body><div class="wrap"><header><div class="logo">HU.</div><div class="label">PERSONAL SPACE</div></header><main><div class="eyebrow">EST. 2027</div><h1>HU.</h1><h2>一个新的开始。</h2><p class="note">个人空间，正在建设中。</p></main><footer><span>© 2027 HU</span><span>aiyunsf.com</span></footer></div></body></html>
+:root{--paper:#f7f6f2;--ink:#22211f;--muted:#737169;--rule:#dedbd2;--accent:#b3563d;--art-a:#b75b42;--art-b:#e8b38f;--art-c:#56544a;--art-light:#f6ded0;--mx:0px;--my:0px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}
+.shell{width:min(100% - 88px,1376px);margin:auto;min-height:100svh;display:flex;flex-direction:column}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 0;border-bottom:1px solid var(--rule)}
+.brand{font-family:Georgia,serif;letter-spacing:-.12em;font-weight:700;line-height:1;font-size:30px;padding-right:4px}
+.brand i{font-style:normal;color:var(--accent)}
+.top-caption{display:flex;align-items:center;gap:9px;letter-spacing:.12em;font-size:10px;color:var(--muted);text-transform:uppercase}
+.dot{width:6px;height:6px;background:var(--accent);border-radius:50%}
+main{flex:1;display:flex;align-items:center;min-height:620px}
+.hero{width:100%;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(32px,5vw,90px);padding:56px 0}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--accent);font-size:11px;font-weight:600;letter-spacing:.14em;margin:0 0 28px}
+.kicker:before{content:"";width:28px;height:1px;background:var(--accent)}
+h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-size:clamp(63px,9.5vw,142px);font-weight:400;letter-spacing:-.085em;line-height:.91;margin:0}
+h1 span{display:block;color:var(--accent);font-size:.86em}
+.cn{font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:600;font-size:clamp(23px,2.6vw,36px);letter-spacing:.04em;margin:36px 0 8px}
+.en{font-size:13px;letter-spacing:.06em;color:var(--muted);line-height:1.7;margin:0}
+.description{font-size:15px;line-height:1.9;letter-spacing:.02em;margin:28px 0 0;color:var(--muted);max-width:320px}
+.art{position:relative;isolation:isolate;margin:0;min-width:0;aspect-ratio:1/1.045;max-width:620px;width:100%;justify-self:end;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding:20px 24px 18px;border:1px solid var(--rule);border-radius:2px;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#fffdf8 0%,#f1ede5 66%,#ede8de 100%)}
+.art:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.36;background-image:linear-gradient(90deg,#8d85760c 1px,transparent 1px),linear-gradient(#8d85760c 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,#000,transparent 78%)}
+.art-head,.art-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;position:relative;z-index:2}
+.art-head{font-size:10px;color:var(--muted);letter-spacing:.13em}
+.art-head b{font-weight:600;color:var(--ink)}
+.art-stage{position:absolute;inset:48px 0 43px;display:grid;place-items:center;pointer-events:none}
+.art-svg{width:100%;max-height:100%;overflow:visible;transform:translate(var(--mx),var(--my));transition:transform .32s cubic-bezier(.2,.7,.3,1)}
+.art-orbit{transform-origin:50% 50%;transform-box:fill-box;animation:drift 15s ease-in-out infinite alternate}
+.art-orbit ellipse,.art-orbit path{transition:stroke .6s,fill .6s}
+.art-core{transform-origin:center;animation:breathe 7s ease-in-out infinite}
+.art[data-mode="2"]{--art-a:#356f78;--art-b:#a4c9c7;--art-c:#344c64;--art-light:#d4e9e6}
+.art[data-mode="3"]{--art-a:#7564a5;--art-b:#d1b9e5;--art-c:#503d64;--art-light:#ebe2f2}
+.art[data-paused="true"] .art-orbit,.art[data-paused="true"] .art-core{animation-play-state:paused}
+@keyframes drift{0%{transform:rotate(-9deg) scale(.97)}100%{transform:rotate(14deg) scale(1.025)}}
+@keyframes breathe{50%{transform:scale(1.065)}}
+.art-foot{align-items:flex-end}.figure-label{font-size:10px;line-height:1.6;letter-spacing:.06em;color:var(--muted)}
+.figure-label strong{color:var(--ink);display:block;font-size:12px;font-weight:500;letter-spacing:.02em}
+.controls{display:flex;align-items:center;gap:7px}
+.control{border:1px solid #d2cdc2;border-radius:999px;padding:8px 11px;background:#f8f6f0cc;color:var(--ink);cursor:pointer;font-size:10px;white-space:nowrap;transition:background .2s,color .2s,border .2s,transform .2s}
+.control:hover{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-2px)}
+.control:active{transform:translateY(0)}.control:disabled{display:none}
+footer{display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--rule);padding:22px 0 28px;color:var(--muted);font-size:11px;letter-spacing:.06em}
+.footer-right{display:flex;align-items:center;gap:14px}.footer-right a:hover{color:var(--accent)}
+@media(min-width:1400px){.shell{width:min(100% - 120px,1376px)}}
+@media(max-width:850px){.shell{width:calc(100% - 44px)}header{padding:24px 0}main{min-height:unset;align-items:initial}.hero{grid-template-columns:1fr;gap:42px;padding:52px 0 40px}.art{justify-self:center;max-width:550px}.cn{margin-top:28px}.description{margin-top:20px}h1{font-size:clamp(75px,16vw,128px)}}
+@media(max-width:420px){.shell{width:calc(100% - 32px)}.art{padding:14px 13px 12px;aspect-ratio:1/1.16}.art-stage{inset:35px -12px 43px}.top-caption{font-size:9px}.controls{gap:4px}.control{padding:7px 8px;font-size:9px}.figure-label{font-size:9px}footer{align-items:flex-start;flex-wrap:wrap;padding:18px 0}.hero{padding-top:44px;gap:34px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.001ms!important;animation-iteration-count:1!important;transition:none!important}.art-svg{transform:none}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header><a class="brand" href="./" aria-label="HU 首页 / Home">HU<i>.</i></a><div class="top-caption"><span class="dot" aria-hidden="true"></span><span>个人空间 <span lang="en">/ PERSONAL SPACE</span></span></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+<div class="hero-copy">
+<p class="kicker"><span>你好，世界</span><span lang="en">HELLO, WORLD.</span></p>
+<h1 id="title">Stay<br>curious<span>.</span></h1>
+<h2 class="cn">保持好奇，持续创造。</h2>
+<p class="en" lang="en">Stay curious. Keep creating.</p>
+<p class="description">一个关于探索、思考与创造的个人空间。</p>
+</div>
+<figure class="art" id="art" data-mode="1" data-paused="false" aria-labelledby="art-caption">
+<div class="art-head"><span><b>01</b> / 03</span><span lang="en">INTERACTIVE STUDY — 2027</span></div>
+<div class="art-stage">
+<svg class="art-svg" viewBox="0 0 520 480" role="img" aria-labelledby="art-title art-desc">
+<title id="art-title">生长 / Growth</title><desc id="art-desc">由交叠的轨道、光影和线条构成的抽象雕塑。/ An abstract orbital sculpture made of overlapping curves and light.</desc>
+<defs>
+<radialGradient id="light" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fffdf7"/><stop offset=".43" stop-color="var(--art-light)"/><stop offset="1" stop-color="var(--art-a)"/></radialGradient>
+<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--art-c)"/><stop offset=".48" stop-color="var(--art-a)"/><stop offset="1" stop-color="var(--art-b)"/></linearGradient>
+<filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<ellipse cx="260" cy="418" rx="122" ry="17" fill="#514335" opacity=".13" filter="url(#shadow)"/>
+<circle cx="260" cy="237" r="159" fill="none" stroke="#c6bfb1" stroke-width=".7" stroke-dasharray="1 8"/>
+<circle cx="260" cy="237" r="193" fill="none" stroke="#c6bfb1" stroke-width=".7" opacity=".7"/>
+<g class="art-core"><circle cx="260" cy="237" r="77" fill="url(#light)" opacity=".92"/><circle cx="237" cy="214" r="28" fill="#fffdf9" opacity=".15" filter="url(#shadow)"/></g>
+<g class="art-orbit" fill="none" stroke="url(#stroke)" stroke-width="1.45">
+<ellipse cx="260" cy="237" rx="171" ry="47" transform="rotate(-25 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="174" ry="52" transform="rotate(-16 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="177" ry="57" transform="rotate(-7 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="180" ry="62" transform="rotate(2 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="171" ry="67" transform="rotate(11 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="174" ry="47" transform="rotate(20 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="177" ry="52" transform="rotate(29 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="180" ry="57" transform="rotate(38 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="171" ry="62" transform="rotate(47 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="174" ry="67" transform="rotate(56 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="177" ry="47" transform="rotate(65 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="180" ry="52" transform="rotate(74 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="171" ry="57" transform="rotate(83 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="174" ry="62" transform="rotate(92 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="177" ry="67" transform="rotate(101 260 237)" opacity="0.88"/><ellipse cx="260" cy="237" rx="180" ry="47" transform="rotate(110 260 237)" opacity="0.48"/><ellipse cx="260" cy="237" rx="171" ry="52" transform="rotate(119 260 237)" opacity="0.58"/><ellipse cx="260" cy="237" rx="174" ry="57" transform="rotate(128 260 237)" opacity="0.68"/><ellipse cx="260" cy="237" rx="177" ry="62" transform="rotate(137 260 237)" opacity="0.78"/><ellipse cx="260" cy="237" rx="180" ry="67" transform="rotate(146 260 237)" opacity="0.88"/>
+<ellipse cx="260" cy="237" rx="184" ry="57" transform="rotate(-31 260 237)" stroke="var(--art-a)" stroke-width="3.4" opacity=".8"/>
+<ellipse cx="260" cy="237" rx="176" ry="61" transform="rotate(62 260 237)" stroke="var(--art-b)" stroke-width="4.3" opacity=".8"/>
+</g>
+<circle cx="122" cy="151" r="6" fill="var(--art-a)"/><circle cx="421" cy="304" r="4" fill="var(--art-c)"/>
+<path d="M55 237h14m-7-7v14m397-14h14m-7-7v14" stroke="#a49b8a" fill="none" stroke-width=".8"/>
+</svg>
+</div>
+<figcaption class="art-foot" id="art-caption"><div class="figure-label"><strong>生长 <span lang="en">/ Growth</span></strong>数字艺术实验 · <span lang="en">ART STUDY</span></div><div class="controls"><button class="control" id="motion" type="button" aria-pressed="false">暂停 / Pause</button><button class="control" id="color" type="button">换色 / Shift ↗</button></div></figcaption>
+</figure>
+</section>
+</main>
+<footer><div>© 2027 HU. <span lang="en">— In progress.</span></div><div class="footer-right"><span>中国 · <span lang="en">CHINA</span></span><a href="https://github.com/Louis-da/HU" aria-label="GitHub 源代码">SOURCE ↗</a></div></footer>
+</div>
+<script>
+(()=>{const art=document.getElementById('art'),motion=document.getElementById('motion'),color=document.getElementById('color'),counter=art.querySelector('.art-head b');let mode=1;
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduced.matches;
+function sync(){art.dataset.paused=String(paused);motion.setAttribute('aria-pressed',String(paused));motion.textContent=paused?'播放 / Play':'暂停 / Pause';}
+sync();motion.addEventListener('click',()=>{paused=!paused;sync();if(paused){art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px')}});
+color.addEventListener('click',()=>{mode=mode%3+1;art.dataset.mode=String(mode);counter.textContent=String(mode).padStart(2,'0')});
+art.addEventListener('pointermove',e=>{if(paused||reduced.matches||e.pointerType==='touch')return;const r=art.getBoundingClientRect();art.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5)*26+'px');art.style.setProperty('--my',((e.clientY-r.top)/r.height-.5)*26+'px')});
+art.addEventListener('pointerleave',()=>{art.style.setProperty('--mx','0px');art.style.setProperty('--my','0px')});})();
+</script>
+</body>
+</html>
