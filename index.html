@@ -89,11 +89,12 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:12px;bo
 .wood-door{background-image:url("world.jpg");background-size:2600% 320%;background-position:85% 44%;box-shadow:inset 6px 0 11px #25312655,inset -4px 0 8px #1c2d2445;filter:saturate(.85) brightness(.89)}.wood-door .door-brace,.wood-door .door-ring{display:none}
 .scene-bottom>span,.scene-bottom>span span{color:#fdf8df;text-shadow:0 1px 8px #192b19}
 .greeting{border-radius:13px 13px 13px 3px}
+.home-links{display:flex;align-items:center;gap:22px}.timeline-link{color:var(--ink);font-size:12px;white-space:nowrap}.timeline-link:hover{color:var(--gold)}.timeline-link span{color:var(--soft);font-size:10px;margin-left:5px}.latest{display:inline-block;font-size:12px;color:var(--gold);margin-top:20px;border-bottom:1px solid var(--line);padding-bottom:5px}.latest:hover{border-color:var(--gold)}@media(max-width:700px){.home-links{gap:12px}.home-links .mini{display:none}}
 </style></head>
 <body>
 <div class="shell">
-<header><a class="logo" href="./" aria-label="HU 首页 / Home">HU<span>.</span></a><span class="mini">个人空间 / <span lang="en">PERSONAL SPACE</span></span></header>
-<main id="main" tabindex="-1"><section class="hero" aria-labelledby="title"><p class="eyebrow">你好，世界 / <span lang="en">HELLO, WORLD</span></p><h1 id="title">HU<span>.</span></h1><h2>保持好奇，持续创造。</h2><p class="translation" lang="en">Stay curious. Keep creating.</p><p class="intro-copy">一个关于探索、思考与创造的个人空间。</p><div class="sig" aria-hidden="true">葫</div></section></main>
+<header><a class="logo" href="./" aria-label="HU 首页 / Home">HU<span>.</span></a><nav class="home-links" aria-label="主导航 / Navigation"><a class="timeline-link" href="timeline.html">时间轴 <span lang="en">Timeline</span></a><span class="mini">个人空间 / <span lang="en">PERSONAL SPACE</span></span></nav></header>
+<main id="main" tabindex="-1"><section class="hero" aria-labelledby="title"><p class="eyebrow">你好，世界 / <span lang="en">HELLO, WORLD</span></p><h1 id="title">HU<span>.</span></h1><h2>保持好奇，持续创造。</h2><p class="translation" lang="en">Stay curious. Keep creating.</p><p class="intro-copy">一个关于探索、思考与创造的个人空间。</p><a class="latest" href="timeline.html#2027-01-01">最新记录 · 第一次抛竿，空手而归 →</a><div class="sig" aria-hidden="true">葫</div></section></main>
 <footer><span>© 2027 HU. · <span lang="en">In progress.</span></span><div class="footer-actions"><button id="replay" class="small-btn" type="button">重游奇遇 / Enter again</button><button id="guide-toggle" class="small-btn" type="button" aria-pressed="true">隐藏小符宝 / Hide guide</button><a href="https://github.com/Louis-da/HU">SOURCE ↗</a></div></footer>
 </div>
 <section id="entrance" hidden aria-label="奇遇之门 / A world of wonder">
